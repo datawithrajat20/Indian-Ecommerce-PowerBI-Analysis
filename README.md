@@ -41,3 +41,10 @@ Data Analyst | SQL | Excel | Power BI | Tableau
 GitHub: https://github.com/datawithrajat20
 
 LinkedIn: Add your LinkedIn profile URL here.
+
+
+
+## 📸 Dashboard Preview
+
+![Indian Ecommerce Power BI Dashboard](Dashboard_Overview.png)
+
