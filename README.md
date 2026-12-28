@@ -40,7 +40,7 @@ Data Analyst | SQL | Excel | Power BI | Tableau
 
 GitHub: https://github.com/datawithrajat20
 
-LinkedIn: Add your LinkedIn profile URL here.
+LinkedIn: www.linkedin.com/in/rajat-rathore-data-analyst
 
 
 
